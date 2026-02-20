@@ -1,0 +1,8 @@
+{
+  "name": "RATE - Music Ranking Game",
+  "description": "A social album ranking game where friends rate songs using specific scoring systems (Eurovision style or Decimal) and reveal the winners in a dramatic presentation mode.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
